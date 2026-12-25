@@ -55,3 +55,8 @@ h3 { font:600 17px/1.25 var(--serif); }
 .cat li { align-items:center; padding:10px; }
 .cat li > div:not(.prices) { flex:1; min-width:0; }
 .thumb { width:76px; height:76px; flex:none; object-fit:cover; background:var(--bg); }
+/* Великі фото на всю висоту картки, як у меню Grain */
+.cat ul li { padding:0 12px 0 0; min-height:112px; }
+.cat ul li:not(:has(.thumb)) { padding:14px 12px; min-height:0; }
+.thumb { width:112px; height:112px; align-self:stretch; }
+@media (max-width:359px) { .thumb { width:88px; } }
