@@ -46,6 +46,7 @@
     var ul = el('ul');
     sec.items.forEach(function (it) {
       var li = el('li'), left = el('div'), right = el('div', 'prices');
+      if (it[4]) { var th = el('img', 'thumb'); th.src = 'img/' + it[4]; th.alt = ''; th.loading = 'lazy'; li.appendChild(th); }
       left.appendChild(el('h3', '', it[0]));
       if (it[1]) left.appendChild(el('span', 'size', it[1]));
       right.appendChild(el('b', '', it[2] + ' грн'));

@@ -52,3 +52,6 @@ h3 { font:600 17px/1.25 var(--serif); }
 .visit .btn { display:inline-block; padding:12px 22px; margin-top:16px; }
 @media (max-width:660px) { .visit { margin-left:12px; margin-right:12px; } }
 @media (min-width:700px) { .cats { justify-content:center; } .features { font-size:15px; } }
+.cat li { align-items:center; padding:10px; }
+.cat li > div:not(.prices) { flex:1; min-width:0; }
+.thumb { width:76px; height:76px; flex:none; object-fit:cover; background:var(--bg); }
