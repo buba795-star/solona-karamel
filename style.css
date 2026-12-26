@@ -72,3 +72,5 @@ h3 { font:600 17px/1.25 var(--serif); }
   .cat > .lead, .cat > .soft { text-align:center; }
   .visit { max-width:1032px; }
 }
+/* дуже вузький екран */
+@media (max-width:359px) { .cat ul .thumb { width:76px; } .cat ul li { gap:8px; padding-right:8px; } h3 { font-size:15.5px; overflow-wrap:anywhere; } }
