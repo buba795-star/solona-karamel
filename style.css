@@ -60,3 +60,15 @@ h3 { font:600 17px/1.25 var(--serif); }
 .cat ul li:not(:has(.thumb)) { padding:14px 12px; min-height:0; }
 .thumb { width:112px; height:112px; align-self:stretch; }
 @media (max-width:359px) { .thumb { width:88px; } }
+/* комп'ютер: ширша розкладка, на телефоні без змін */
+@media (min-width:860px) {
+  main { max-width:1080px; padding:0 24px; }
+  .cat h2 { justify-content:center; }
+  .hint { text-align:center; }
+  .cat ul { display:grid; grid-template-columns:1fr 1fr; gap:10px; background:none; }
+  .cat ul { padding-top:10px; }
+  .cat ul li { background:var(--card); border-bottom:0; }
+  .gallery, .cat > .lead, .cat > .soft, .cat > .btn, .dessert { max-width:640px; margin-left:auto; margin-right:auto; }
+  .cat > .lead, .cat > .soft { text-align:center; }
+  .visit { max-width:1032px; }
+}
